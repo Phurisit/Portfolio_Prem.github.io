@@ -381,6 +381,7 @@ html[data-theme="dark"] .about-card-dark { opacity: 1; visibility: visible; }
 .skill-lane:has(.skill-item:focus-visible) .skill-group { min-width: 0; flex-wrap: wrap; justify-content: center; }
 .skill-lane:has(.skill-item:focus-visible) .skill-group[aria-hidden="true"] { display: none; }
 .skill-tooltip {
+    white-space: pre-line;
     position: fixed;
     z-index: 40;
     max-width: min(290px, calc(100vw - 24px));
