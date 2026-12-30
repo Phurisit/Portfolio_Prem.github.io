@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#f4eddb">
+        <script>
+            try {
+                document.documentElement.dataset.theme = "light";
+                const navigation = performance.getEntriesByType("navigation")[0];
+                if (navigation?.type === "reload") {
+                    history.scrollRestoration = "manual";
+                    window.addEventListener("pageshow", () => window.scrollTo({ top: 0, left: 0, behavior: "instant" }));
+                    try { history.replaceState(null, "", location.pathname + location.search); } catch {}
+                }
+            } catch { document.documentElement.dataset.theme = "light"; }
+        </script>
+        <meta name="description" content="พอร์ตฟอลิโอของธรรมรัตน จิตรุ่งอนันต์ นักเรียนผู้สนใจนวัตกรรมและวิศวกรรมคอมพิวเตอร์">
+        <title>Portfolio | Thammarattana Jitrunganan</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="site-nav" aria-label="เมนูหลัก">
+            <div class="nav-links">
+                <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.4 7 .9-5.1 4.9 1.3 7L12 17.8l-6.2 3.4 1.3-7L2 9.3l7-.9z"/></svg>Main</a>
+                <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm-9 9a9 9 0 0 1 18 0z"/></svg>About</a>
+                <a href="#skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg>Skill</a>
+                <a href="#works"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 10-10 10L2 12z"/></svg>Project</a>
+            </div>
+            <a class="contact-link" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zm2 2v1l8 5 8-5V7l-8 5z"/></svg>Contact</a>
+        </nav>
+
+        <main>
+            <header class="hero section-shell" id="home">
+                <div class="hero-art">
+                    <div class="hero-visual">
+                        <div class="hero-backdrop" aria-hidden="true"></div>
+                        <!-- เปลี่ยนรูปหน้า Main ได้ที่ src ด้านล่าง วางไฟล์รูปไว้ข้าง index.html -->
+                        <img src="Photo for portfolio.png" alt="ภาพประกอบพอร์ตฟอลิโอ" class="hero-character">
+                    </div>
+                    <div class="code-name">
+                        <span class="visually-hidden">ธรรมรัตน จิตรุ่งอนันต์</span>
+                        <div class="code-name-track" aria-hidden="true">ธรรมรัตน จิตรุ่งอนันต์</div>
+                    </div>
+                </div>
+                <div class="hero-copy">
+                    <p class="eyebrow">PORTFOLIO · 2026</p>
+                    <h1>Thammarattana<br><span>Jitrunganan</span></h1>
+                    <p class="hero-role">Innovation Creator &amp; FrontEnd developer</p>
+                    <p class="hero-intro">ผมนายธรรมรัตน จิตรุ่งอนันต์ ปัจจุบันกำลังศึกษาอยู่ที่โรงเรียนวัดสุทธิวราราม กลุ่มการเรียนเตรียมวิศวกรรมเทคโนโลยี ชั้นมัธยมศึกษาปีที่ 6 ผมเป็นคนที่สนใจในเรื่องของเทคโนโลยีที่ช่วยแก้ปัญหาให้กับผู้คน ผมพร้อมเรียนรู้และพัฒนาตัวเองอย่างต่อเนื่อง เพื่อที่จะได้เป็น <strong>ฮีโร่</strong></p>
+                    <a class="hero-about-link" href="#about">เกี่ยวกับผม <span aria-hidden="true">↓</span></a>
+                </div>
+                <a class="scroll-arrow" href="#about" aria-label="รู้จักผมเพิ่มเติม">↓</a>
+            </header>
+
+            <section class="content-section section-shell" id="about">
+                <p class="eyebrow">01 — ABOUT</p>
+                <h2>เกี่ยวกับ<span>ผม</span></h2>
+                <div class="about-showcase">
+                    <div class="about-letter">
+                        <img src="Letter.png" alt="จดหมาย Why Hero? เล่าจุดเริ่มต้นความสนใจด้านเทคโนโลยี">
+                    </div>
+                    <div class="about-card-float">
+                        <div class="about-card-art">
+                            <img class="about-card-light" src="Card.png" alt="การ์ด Innovation Creator">
+                            <img class="about-card-dark" src="Koichi pic.png" alt="ภาพ Koichi">
+                            <button class="theme-trigger" type="button" aria-label="เปลี่ยนเป็นธีมมืด" aria-pressed="false">
+                                <img src="Koichi Haimawari.jfif" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section skills-section" id="skills">
+                <div class="section-shell skills-heading">
+                    <p class="eyebrow">SKILL</p>
+                    <h2>ทักษะและความสนใจ</h2>
+                    <div class="skills-controls"><button class="skill-pause" type="button" aria-pressed="false">หยุดการเลื่อน</button></div>
+                </div>
+                <div class="skill-gallery">
+                    <div class="skill-lane">
+                        <div class="skill-window"><div class="skill-track"><div class="skill-group">
+                            <button class="skill-item" type="button" data-description="Basic knowledge of C (Current Learning)"><img draggable="false" src="Skill picture/C logo.png" alt="" loading="lazy"><span>C</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of C++ (Current Learning)"><img draggable="false" src="Skill picture/C++ logo.png" alt="" loading="lazy"><span>C++</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of Java"><img draggable="false" src="Skill picture/Java logo.png" alt="" loading="lazy"><span>Java</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of Python"><img draggable="false" src="Skill picture/Python logo.webp" alt="" loading="lazy"><span>Python</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of Lua"><img draggable="false" src="Skill picture/Lua logo.webp" alt="" loading="lazy"><span>Lua</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of JavaScript"><img draggable="false" src="Skill picture/JS logo.png" alt="" loading="lazy"><span>JavaScript</span></button>
+                        </div></div></div>
+                    </div>
+                    <div class="skill-lane">
+                        <div class="skill-window"><div class="skill-track"><div class="skill-group">
+                            <button class="skill-item" type="button" data-description="Basic knowledge of HTML"><img draggable="false" src="Skill picture/HTML logo.png" alt="" loading="lazy"><span>HTML</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of CSS"><img draggable="false" src="Skill picture/CSS logo.png" alt="" loading="lazy"><span>CSS</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of MySQL"><img draggable="false" src="Skill picture/Mysql logo.png" alt="" loading="lazy"><span>MySQL</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of GitHub"><img draggable="false" src="Skill picture/Github logo.png" alt="" loading="lazy"><span>GitHub</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of Git"><img draggable="false" src="Skill picture/Git logo.png" alt="" loading="lazy"><span>Git</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of Arduino (Current Learning)"><img draggable="false" src="Skill picture/Arduino logo.png" alt="" loading="lazy"><span>Arduino</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of Figma"><img draggable="false" src="Skill picture/Figma logo.jfif" alt="" loading="lazy"><span>Figma</span></button>
+                            <button class="skill-item" type="button" data-description="Basic knowledge of Capcut"><img draggable="false" src="Skill picture/Capcut logo.png" alt="" loading="lazy"><span>CapCut</span></button>
+                        </div></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section section-shell" id="works">
+                <p class="eyebrow">03 — SELECTED WORK</p>
+                <h2>ผลงานและ<span>กิจกรรม</span></h2>
+                <input type="radio" name="cat" id="cat-all" class="visually-hidden" checked>
+                <input type="radio" name="cat" id="cat-competition" class="visually-hidden">
+                <input type="radio" name="cat" id="cat-activity" class="visually-hidden">
+                <div class="filter-bar" role="group" aria-label="เลือกหมวดผลงาน">
+                    <label for="cat-all">ทั้งหมด</label>
+                    <label for="cat-competition">การแข่งขัน</label>
+                    <label for="cat-activity">กิจกรรม</label>
+                </div>
+                <p class="visually-hidden" id="filter-status" role="status"></p>
+                <div class="work-list"><div class="row g-4">
+                    <div class="col-md-6 col-lg-4 work" data-category="competition"><article class="work-card h-100"><img src="วาจาคำสาปปป.jpg" alt="ผลงาน MRTA Innovation Camp" class="work-img"><div class="work-card-body"><span class="work-tag">การแข่งขัน</span><h3 class="work-title">รางวัลชมเชยระดับประเทศ MRTA Innovation Camp 2026</h3><p class="work-desc">ได้รับรางวัลชมเชยระดับประเทศ รายการ MRTA Innovation Camp 2026</p></div></article></div>
+                    <div class="col-md-6 col-lg-4 work" data-category="competition"><article class="work-card h-100"><img src="ศิลปะ.jpg" alt="ผลงานประกวดโครงงานคณิตศาสตร์" class="work-img"><div class="work-card-body"><span class="work-tag">การแข่งขัน</span><h3 class="work-title">รางวัลเหรียญทองชนะเลิศอันดับ 1 แข่งขันประกวดโครงงานคณิตศาสตร์</h3><p class="work-desc">ได้รับรางวัลเหรียญทองชนะเลิศอันดับ 1 ในการแข่งขันประกวดโครงงานคณิตศาสตร์</p></div></article></div>
+                    <div class="col-md-6 col-lg-4 work" data-category="competition"><article class="work-card h-100"><img src="ICT.jpg" alt="กิจกรรม Mini hackathon ICT Summer Camp" class="work-img"><div class="work-card-body"><span class="work-tag">การแข่งขัน</span><h3 class="work-title">Mini hackathon ICT Summer Camp 2026</h3><p class="work-desc">ได้รับรางวัลรองชนะเลิศอันดับ 1 Mini hackathon ICT Summer Camp 2026</p></div></article></div>
+                    <div class="col-md-6 col-lg-4 work" data-category="activity"><article class="work-card h-100"><img src="กน.jpg" alt="กิจกรรมคณะกรรมการสภานักเรียน" class="work-img"><div class="work-card-body"><span class="work-tag">กิจกรรม</span><h3 class="work-title">คณะกรรมการสภานักเรียน</h3><p class="work-desc">เป็นสมาชิกของคณะกรรมการสภานักเรียน</p></div></article></div>
+                    <div class="col-md-6 col-lg-4 work" data-category="activity"><article class="work-card h-100"><img src="Warmkid.jpg" alt="กิจกรรม Warmkidcamp 2" class="work-img"><div class="work-card-body"><span class="work-tag">กิจกรรม</span><h3 class="work-title">Warmkidcamp 2</h3><p class="work-desc">เข้าร่วม Warmkidcamp 2</p></div></article></div>
+                    <div class="col-md-6 col-lg-4 work" data-category="activity"><article class="work-card h-100"><img src="CE Next Gen.jpg" alt="กิจกรรม CE Next Gen 3" class="work-img"><div class="work-card-body"><span class="work-tag">กิจกรรม</span><h3 class="work-title">CE Next Gen 3</h3><p class="work-desc">เข้าร่วม CE Next Gen 3</p></div></article></div>
+                </div></div>
+            </section>
+
+            <section class="contact-section section-shell" id="contact">
+                <p class="eyebrow">CONTACT</p>
+                <h2>ช่องทางติดต่อ</h2>
+                <div class="contact-actions">
+                    <a class="social-item" href="https://www.facebook.com/prem.thammarattana.2024/" target="_blank" rel="noopener"><img src="Contact zone/Facebook.jfif" alt=""><span>Facebook</span></a>
+                    <a class="social-item" href="https://www.instagram.com/pxmtzjk._/" target="_blank" rel="noopener"><img src="Contact zone/instagram.webp" alt=""><span>Instagram</span></a>
+                    <button class="social-item" type="button" data-contact="gmail"><img src="Contact zone/Gmail.jfif" alt=""><span>Gmail</span></button>
+                    <a class="social-item" href="https://www.tiktok.com/@ptjkrubb" target="_blank" rel="noopener"><img src="Contact zone/Tiktok.jfif" alt=""><span>TikTok</span></a>
+                    <button class="social-item" type="button" data-contact="discord"><img src="Contact zone/Discord.jfif" alt=""><span>Discord</span></button>
+                </div>
+            </section>
+        </main>
+        <dialog class="contact-dialog" aria-labelledby="contact-dialog-title">
+            <h2 id="contact-dialog-title"></h2>
+            <input class="contact-value" readonly aria-label="ข้อมูลติดต่อ">
+            <div class="dialog-actions">
+                <button class="copy-contact" type="button">Copy</button>
+                <button class="close-contact" type="button">ย้อนกลับ</button>
+            </div>
+            <p class="copy-status" role="status"></p>
+        </dialog>
+        <footer class="site-footer"><span>THAMMARATTANA JITRUNGANAN</span><span>แก้ไขล่าสุดเมื่อวันที่ 30/12/2569</span></footer>
+        <script>
+            // ถอดรหัสข้อความทีละตัว โดยคงตำแหน่งแถบข้อความไว้
+            const codeDisplay = document.querySelector(".code-name-track");
+            const codeMessages = [
+                "ธรรมรัตน จิตรุ่งอนันต์",
+                "const creator = {}",
+                "ธรรมรัตน จิตรุ่งอนันต์",
+                "function innovate() {}"
+            ];
+            const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+            const segmenter = typeof Intl.Segmenter === "function"
+                ? new Intl.Segmenter("th", { granularity: "grapheme" }) : null;
+            const splitText = text => segmenter
+                ? Array.from(segmenter.segment(text), part => part.segment) : Array.from(text);
+            const symbols = "0123456789{}[]<>/=+*#";
+            let messageIndex = 0;
+            let frame = 0;
+            let timer;
+            function animateCode() {
+                const characters = splitText(codeMessages[messageIndex]);
+                const revealed = Math.max(0, Math.floor((frame - 20) / 2));
+                codeDisplay.textContent = characters.map((character, index) =>
+                    index < revealed || character === " " ? character
+                        : symbols[Math.floor(Math.random() * symbols.length)]
+                ).join("");
+                if (codeMessages[messageIndex] === codeMessages[0] && revealed >= characters.length) {
+                    window.clearInterval(timer);
+                    codeDisplay.textContent = codeMessages[0];
+                    return;
+                }
+                if (revealed > characters.length + 28) {
+                    messageIndex = (messageIndex + 1) % codeMessages.length;
+                    frame = 0;
+                } else {
+                    frame++;
+                }
+            }
+            function updateCodeMotion() {
+                window.clearInterval(timer);
+                codeDisplay.textContent = codeMessages[0];
+                messageIndex = 1;
+                frame = 0;
+                if (!motionPreference.matches) timer = window.setInterval(animateCode, 60);
+            }
+            updateCodeMotion();
+            motionPreference.addEventListener("change", updateCodeMotion);
+        </script>
+        <script>
+            const navLinks = [...document.querySelectorAll(".site-nav a[href^='#']")];
+            const navSections = navLinks.map(link => document.querySelector(link.hash));
+            let scrollFrame = 0;
+            function updateCurrentSection() {
+                const offset = document.querySelector(".site-nav").offsetHeight + 32;
+                let current = 0;
+                navSections.forEach((section, index) => {
+                    if (section && section.getBoundingClientRect().top <= offset) current = index;
+                });
+                if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+                    current = navLinks.length - 1;
+                }
+                navLinks.forEach((link, index) => {
+                    if (index === current) link.setAttribute("aria-current", "location");
+                    else link.removeAttribute("aria-current");
+                });
+                scrollFrame = 0;
+            }
+            window.addEventListener("scroll", () => {
+                if (!scrollFrame) scrollFrame = window.requestAnimationFrame(updateCurrentSection);
+            }, { passive: true });
+            window.addEventListener("resize", updateCurrentSection);
+            updateCurrentSection();
+
+            if ("IntersectionObserver" in window && !motionPreference.matches) {
+                const revealObserver = new IntersectionObserver(entries => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("is-visible");
+                            revealObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12, rootMargin: "0px 0px -4% 0px" });
+                const revealItems = document.querySelectorAll(
+                    ".content-section h2, .about-showcase, .work, .contact-section h2, .contact-section > p"
+                );
+                revealItems.forEach((item, index) => {
+                    if (item.getBoundingClientRect().top > window.innerHeight * .96) {
+                        item.style.setProperty("--reveal-delay", item.classList.contains("work") ? `${(index % 3) * 75}ms` : "0ms");
+                        item.classList.add("reveal-pending");
+                        revealObserver.observe(item);
+                    }
+                });
+                motionPreference.addEventListener("change", () => {
+                    if (motionPreference.matches) {
+                        revealObserver.disconnect();
+                        document.querySelectorAll(".reveal-pending").forEach(item => item.classList.remove("reveal-pending"));
+                    }
+                });
+            }
+
+            const workList = document.querySelector(".work-list");
+            const workItems = [...workList.querySelectorAll(".work")];
+            const filters = [...document.querySelectorAll("input[name='cat']")];
+            const filterStatus = document.getElementById("filter-status");
+            let filterTimer;
+            document.documentElement.classList.add("filters-enhanced");
+            function showFilteredWorks() {
+                const selected = filters.find(input => input.checked).id.replace("cat-", "");
+                let visibleCount = 0;
+                workItems.forEach(item => {
+                    item.hidden = selected !== "all" && item.dataset.category !== selected;
+                    const card = item.querySelector(".work-card");
+                    card.classList.remove("filter-enter");
+                    if (!item.hidden) {
+                        card.style.setProperty("--filter-delay", `${visibleCount * 45}ms`);
+                        if (!motionPreference.matches) card.classList.add("filter-enter");
+                        visibleCount++;
+                    }
+                });
+                workList.classList.remove("is-leaving");
+                filterStatus.textContent = `แสดงผลงาน ${visibleCount} รายการ`;
+            }
+            filters.forEach(input => input.addEventListener("change", () => {
+                window.clearTimeout(filterTimer);
+                workList.querySelectorAll(".filter-enter").forEach(card => card.classList.remove("filter-enter"));
+                if (motionPreference.matches) {
+                    showFilteredWorks();
+                } else {
+                    workList.classList.add("is-leaving");
+                    filterTimer = window.setTimeout(showFilteredWorks, 180);
+                }
+            }));
+            showFilteredWorks();
+        </script>
+        <script>
+            const skillGallery = document.querySelector(".skill-gallery");
+            const skillPause = document.querySelector(".skill-pause");
+            const skillTooltip = document.createElement("div");
+            skillTooltip.className = "skill-tooltip";
+            skillTooltip.id = "skill-tooltip";
+            skillTooltip.setAttribute("role", "tooltip");
+            skillTooltip.hidden = true;
+            document.body.appendChild(skillTooltip);
+            let activeSkill = null;
+            let pinnedSkill = null;
+            let drag = null;
+            let suppressClickUntil = 0;
+
+            function hideSkillTooltip() {
+                if (activeSkill) activeSkill.removeAttribute("aria-describedby");
+                skillGallery.querySelectorAll(".is-pinned").forEach(lane => lane.classList.remove("is-pinned"));
+                activeSkill = null;
+                pinnedSkill = null;
+                skillTooltip.hidden = true;
+            }
+            function showSkillTooltip(item) {
+                if (activeSkill !== item) hideSkillTooltip();
+                activeSkill = item;
+                skillTooltip.textContent = item.dataset.description;
+                skillTooltip.hidden = false;
+                item.setAttribute("aria-describedby", skillTooltip.id);
+                const rect = item.getBoundingClientRect();
+                const tip = skillTooltip.getBoundingClientRect();
+                skillTooltip.style.left = `${Math.max(12, Math.min(rect.left + (rect.width - tip.width) / 2, innerWidth - tip.width - 12))}px`;
+                skillTooltip.style.top = `${rect.top > tip.height + 12 ? rect.top - tip.height - 8 : rect.bottom + 8}px`;
+            }
+            skillGallery.querySelectorAll(".skill-lane").forEach(lane => {
+                const group = lane.querySelector(".skill-group");
+                const copy = group.cloneNode(true);
+                copy.setAttribute("aria-hidden", "true");
+                copy.querySelectorAll("button").forEach(button => button.tabIndex = -1);
+                lane.querySelector(".skill-track").appendChild(copy);
+                lane.classList.add("is-looping");
+                const windowElement = lane.querySelector(".skill-window");
+                const track = lane.querySelector(".skill-track");
+                windowElement.addEventListener("pointerdown", event => {
+                    if (!event.isPrimary || event.button !== 0) return;
+                    const animation = track.getAnimations()[0];
+                    if (!animation || typeof animation.currentTime !== "number") return;
+                    drag = {
+                        pointerId: event.pointerId, lane, windowElement, animation,
+                        startX: event.clientX, startTime: animation.currentTime,
+                        width: group.getBoundingClientRect().width,
+                        duration: animation.effect.getTiming().duration,
+                        reverse: getComputedStyle(track).animationDirection === "reverse",
+                        moved: false
+                    };
+                    lane.classList.add("is-dragging");
+                });
+                windowElement.addEventListener("dragstart", event => event.preventDefault());
+            });
+            document.addEventListener("pointermove", event => {
+                if (!drag || event.pointerId !== drag.pointerId) return;
+                const dx = event.clientX - drag.startX;
+                if (!drag.moved && Math.abs(dx) < 5) return;
+                if (!drag.moved) {
+                    drag.moved = true;
+                    hideSkillTooltip();
+                    drag.windowElement.setPointerCapture(event.pointerId);
+                }
+                event.preventDefault();
+                const nextTime = drag.startTime + (drag.reverse ? dx : -dx) / drag.width * drag.duration;
+                drag.animation.currentTime = ((nextTime % drag.duration) + drag.duration) % drag.duration;
+            }, { passive: false });
+            function finishSkillDrag(event) {
+                if (!drag || (event && event.pointerId !== drag.pointerId)) return;
+                if (drag.moved) suppressClickUntil = performance.now() + 350;
+                drag.lane.classList.remove("is-dragging");
+                drag = null;
+            }
+            document.addEventListener("pointerup", finishSkillDrag);
+            document.addEventListener("pointercancel", finishSkillDrag);
+            window.addEventListener("blur", () => finishSkillDrag());
+            skillGallery.addEventListener("click", event => {
+                if (performance.now() < suppressClickUntil) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+            }, true);
+            skillGallery.addEventListener("pointerover", event => {
+                const item = event.target.closest(".skill-item");
+                if (item && !drag && event.pointerType !== "touch" && !item.contains(event.relatedTarget)) showSkillTooltip(item);
+            });
+            skillGallery.addEventListener("pointerout", event => {
+                const item = event.target.closest(".skill-item");
+                if (item && item === activeSkill && !item.contains(event.relatedTarget) && pinnedSkill !== item && !item.matches(":focus-visible")) hideSkillTooltip();
+            });
+            skillGallery.addEventListener("focusin", event => {
+                if (event.target.matches(".skill-item:focus-visible")) showSkillTooltip(event.target);
+            });
+            skillGallery.addEventListener("focusout", event => {
+                if (event.target === activeSkill && pinnedSkill !== activeSkill) hideSkillTooltip();
+            });
+            skillGallery.addEventListener("click", event => {
+                const item = event.target.closest(".skill-item");
+                if (!item) return;
+                if (pinnedSkill === item) hideSkillTooltip();
+                else {
+                    showSkillTooltip(item);
+                    pinnedSkill = item;
+                    item.closest(".skill-lane").classList.add("is-pinned");
+                }
+            });
+            document.addEventListener("click", event => {
+                if (!event.target.closest(".skill-item")) hideSkillTooltip();
+            });
+            document.addEventListener("keydown", event => {
+                if (event.key === "Escape") hideSkillTooltip();
+            });
+            window.addEventListener("scroll", hideSkillTooltip, { passive: true });
+            window.addEventListener("resize", hideSkillTooltip);
+            skillPause.addEventListener("click", () => {
+                const paused = skillGallery.classList.toggle("is-paused");
+                skillPause.setAttribute("aria-pressed", String(paused));
+                skillPause.textContent = paused ? "เริ่มเลื่อนต่อ" : "หยุดการเลื่อน";
+                hideSkillTooltip();
+            });
+
+            const contactDialog = document.querySelector(".contact-dialog");
+            const contactValue = contactDialog.querySelector(".contact-value");
+            const copyStatus = contactDialog.querySelector(".copy-status");
+            const contactDetails = {
+                gmail: { title: "Gmail", value: "premthammarattanajitrunganan@gmail.com" },
+                discord: { title: "Discord", value: "pxmtzjk._" }
+            };
+            let closingContact = false;
+            function closeContactDialog() {
+                if (closingContact || !contactDialog.open) return;
+                closingContact = true;
+                contactDialog.classList.remove("is-open");
+                window.setTimeout(() => contactDialog.close(), motionPreference.matches ? 0 : 250);
+            }
+            document.querySelectorAll("[data-contact]").forEach(button => {
+                button.addEventListener("click", () => {
+                    const detail = contactDetails[button.dataset.contact];
+                    contactDialog.querySelector("h2").textContent = detail.title;
+                    contactValue.value = detail.value;
+                    copyStatus.textContent = "";
+                    contactDialog.showModal();
+                    contactDialog.getBoundingClientRect();
+                    window.requestAnimationFrame(() => {
+                        if (contactDialog.open && !closingContact) contactDialog.classList.add("is-open");
+                    });
+                });
+            });
+            contactDialog.querySelector(".close-contact").addEventListener("click", closeContactDialog);
+            contactDialog.addEventListener("cancel", event => {
+                event.preventDefault();
+                closeContactDialog();
+            });
+            contactDialog.addEventListener("close", () => {
+                contactDialog.classList.remove("is-open");
+                closingContact = false;
+            });
+            contactDialog.querySelector(".copy-contact").addEventListener("click", async () => {
+                try {
+                    if (!navigator.clipboard) throw new Error("Clipboard unavailable");
+                    await navigator.clipboard.writeText(contactValue.value);
+                    copyStatus.textContent = "คัดลอกแล้ว";
+                } catch {
+                    contactValue.focus();
+                    contactValue.select();
+                    let copied = false;
+                    try { copied = document.execCommand("copy"); } catch {}
+                    copyStatus.textContent = copied ? "คัดลอกแล้ว" : "เลือกข้อความไว้แล้ว กรุณาคัดลอกด้วยตนเอง";
+                }
+            });
+        </script>
+        <script>
+            const themeButton = document.querySelector(".theme-trigger");
+            const themeOverlay = document.createElement("div");
+            themeOverlay.className = "theme-transition";
+            themeOverlay.setAttribute("aria-hidden", "true");
+            document.body.appendChild(themeOverlay);
+            const themeWave = document.createElement("div");
+            themeWave.className = "theme-wave";
+            themeWave.setAttribute("aria-hidden", "true");
+            themeWave.hidden = true;
+            document.body.appendChild(themeWave);
+            let changingTheme = false;
+
+            function setPortfolioTheme(theme) {
+                const dark = theme === "dark";
+                document.documentElement.dataset.theme = theme;
+                themeButton.setAttribute("aria-pressed", String(dark));
+                themeButton.setAttribute("aria-label", "ธีมมืด");
+                themeButton.title = dark ? "กลับธีมครีม" : "เปลี่ยนเป็นธีมมืด";
+                document.querySelector('meta[name="theme-color"]').content = dark ? "#101725" : "#f4eddb";
+            }
+
+            setPortfolioTheme(document.documentElement.dataset.theme);
+            themeButton.addEventListener("click", async () => {
+                if (changingTheme) return;
+                const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+                if (motionPreference.matches || typeof themeOverlay.animate !== "function") {
+                    setPortfolioTheme(nextTheme);
+                    return;
+                }
+                changingTheme = true;
+                const bounds = themeButton.getBoundingClientRect();
+                const x = bounds.left + bounds.width / 2;
+                const y = bounds.top + bounds.height / 2;
+                const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + 4;
+                themeOverlay.style.background = nextTheme === "dark" ? "#101725" : "#f4eddb";
+                themeOverlay.style.visibility = "visible";
+                themeWave.style.left = `${x}px`;
+                themeWave.style.top = `${y}px`;
+                themeWave.hidden = false;
+                try {
+                    themeWave.animate([
+                        { width: "0px", height: "0px", opacity: 0 },
+                        { opacity: 1, offset: .12 },
+                        { width: `${radius * 2}px`, height: `${radius * 2}px`, opacity: 0 }
+                    ], { duration: 950, easing: "cubic-bezier(.22, .65, .25, 1)", fill: "forwards" });
+                    const expand = themeOverlay.animate([
+                        { clipPath: `circle(0px at ${x}px ${y}px)` },
+                        { clipPath: `circle(${radius}px at ${x}px ${y}px)` }
+                    ], { duration: 950, easing: "cubic-bezier(.22, .65, .25, 1)", fill: "forwards" });
+                    await expand.finished;
+                    setPortfolioTheme(nextTheme);
+                    const fade = themeOverlay.animate([{ opacity: 1 }, { opacity: 0 }], {
+                        duration: 250, easing: "ease-out", fill: "forwards"
+                    });
+                    await fade.finished;
+                } catch {
+                    setPortfolioTheme(nextTheme);
+                } finally {
+                    themeOverlay.style.visibility = "hidden";
+                    themeOverlay.getAnimations().forEach(animation => animation.cancel());
+                    themeWave.getAnimations().forEach(animation => animation.cancel());
+                    themeWave.hidden = true;
+                    changingTheme = false;
+                }
+            });
+        </script>
+    </body>
+</html>
